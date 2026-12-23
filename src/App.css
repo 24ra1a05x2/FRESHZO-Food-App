@@ -1,0 +1,221 @@
+
+/* GLOBAL RESET */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f7faf7;
+  color: #222;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* NAVBAR */
+
+.navbar {
+  width: 100%;
+  min-height: 85px;
+  padding: 12px 5%;
+  background: #ffffff;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  gap: 20px;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+/* COMPANY LOGO */
+
+.company-logo {
+  text-decoration: none;
+  color: #168a43;
+  flex-shrink: 0;
+}
+
+.company-logo h1 {
+  font-size: 30px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.company-logo h1 span {
+  color: #ffb300;
+}
+
+.company-logo p {
+  font-size: 9px;
+  letter-spacing: 1.5px;
+  color: #777;
+  margin-top: 3px;
+}
+
+/* NAVIGATION MENU */
+
+.nav-menu {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 18px;
+}
+
+/* NAV LINKS */
+
+.nav-link {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+
+  text-decoration: none;
+  color: #333;
+
+  font-size: 14px;
+  font-weight: 600;
+
+  padding: 10px 4px;
+
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #168a43;
+}
+
+/* CART COUNT */
+
+.cart-count {
+  background: #168a43;
+  color: white;
+
+  min-width: 21px;
+  height: 21px;
+
+  border-radius: 50%;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  font-size: 11px;
+  font-weight: bold;
+}
+
+/* LOGIN BUTTON */
+
+.login-nav-btn {
+  text-decoration: none;
+
+  color: #168a43;
+  border: 2px solid #168a43;
+
+  padding: 10px 19px;
+  border-radius: 7px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.login-nav-btn:hover {
+  background: #e8f5e9;
+}
+
+/* SIGNUP BUTTON */
+
+.signup-nav-btn {
+  text-decoration: none;
+
+  color: white;
+  background: #168a43;
+
+  padding: 11px 19px;
+  border-radius: 7px;
+
+  font-size: 14px;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+.signup-nav-btn:hover {
+  background: #09632e;
+  transform: translateY(-2px);
+}
+
+/* MAIN CONTENT */
+
+.main-content {
+  width: 100%;
+  min-height: calc(100vh - 85px);
+}
+
+/* RESPONSIVE NAVBAR */
+
+@media (max-width: 1100px) {
+
+  .navbar {
+    padding: 12px 3%;
+  }
+
+  .nav-menu {
+    gap: 11px;
+  }
+
+  .nav-link {
+    font-size: 13px;
+  }
+
+}
+
+@media (max-width: 850px) {
+
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .nav-menu {
+    justify-content: center;
+    flex-wrap: wrap;
+  }
+
+}
+
+@media (max-width: 500px) {
+
+  .company-logo h1 {
+    font-size: 26px;
+  }
+
+  .nav-menu {
+    gap: 8px;
+  }
+
+  .nav-link {
+    font-size: 12px;
+    padding: 8px 5px;
+  }
+
+  .login-nav-btn,
+  .signup-nav-btn {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+}
